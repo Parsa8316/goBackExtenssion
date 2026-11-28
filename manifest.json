@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "URL Up (One Level Back)",
+  "version": "1.0",
+  "description": "بازگشت یک مرحله به عقب در سلسله‌مراتب آدرس صفحه (مشابه دکمه Up در ویندوز)",
+  "icons": {
+    "128": "icon128.png"
+  },
+  "permissions": ["activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "رفتن به یک سطح بالاتر (Alt + Up)"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Up",
+        "mac": "Alt+Up"
+      },
+      "description": "یک مرحله بازگشت به عقب در URL"
+    }
+  }
+}
